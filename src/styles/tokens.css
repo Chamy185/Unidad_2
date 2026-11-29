@@ -1,0 +1,56 @@
+:root {
+  /* ---- Superficies ---- */
+  --bg: #060a0f;
+  --bg-soft: #0a1017;
+  --panel: #0d151e;
+  --panel-2: #111b25;
+  --panel-3: #16222e;
+  --line: #1c2a38;
+  --line-soft: #16222d;
+  --line-strong: #2a3d50;
+
+  /* ---- Texto ---- */
+  --text: #e7eff7;
+  --text-dim: #9db0c2;
+  --text-mute: #6a7f93;
+  --text-faint: #4c5f72;
+
+  /* ---- Acentos ---- */
+  --accent: #2fe0c4;
+  --accent-strong: #12c7ab;
+  --accent-soft: rgba(47, 224, 196, 0.12);
+  --accent-line: rgba(47, 224, 196, 0.34);
+  --blue: #4ea8ff;
+  --blue-soft: rgba(78, 168, 255, 0.12);
+  --violet: #a68bff;
+  --violet-soft: rgba(166, 139, 255, 0.13);
+  --amber: #ffb457;
+  --amber-soft: rgba(255, 180, 87, 0.13);
+  --rose: #ff6f8b;
+  --rose-soft: rgba(255, 111, 139, 0.13);
+  --green: #46df9b;
+  --green-soft: rgba(70, 223, 155, 0.12);
+
+  /* ---- Tipografía ---- */
+  --font-ui: "Segoe UI Variable Text", "Segoe UI", Inter, system-ui, -apple-system,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", Inter, system-ui, sans-serif;
+  --font-mono: "Cascadia Code", "JetBrains Mono", "Fira Code", Consolas, "Courier New",
+    monospace;
+
+  /* ---- Formas ---- */
+  --r-sm: 8px;
+  --r-md: 11px;
+  --r-lg: 16px;
+  --r-xl: 20px;
+  --r-full: 999px;
+
+  --shadow-panel: 0 1px 0 rgba(255, 255, 255, 0.03) inset,
+    0 18px 40px -24px rgba(0, 0, 0, 0.9);
+  --shadow-glow: 0 0 0 1px rgba(47, 224, 196, 0.22), 0 0 34px -8px rgba(47, 224, 196, 0.3);
+
+  --sidebar-w: 268px;
+  --header-h: 62px;
+
+  color-scheme: dark;
+}
